@@ -1,11 +1,12 @@
 # LeetCode Solutions
 
-**147** problems solved — 87 easy · 60 medium · 0 hard
+**149** problems solved — 87 easy · 62 medium · 0 hard
 
 | # | Problem | Difficulty | Solution | Notes |
 | ---: | :--- | :--- | :--- | :---: |
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | [Python](Easy/0001-two-sum/two-sum.py) |  |
 | 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | [Java](Medium/0003-longest-substring-without-repeating-characters/longest-substring-without-repeating-characters.java) |  |
+| 7 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/) | Medium | [Python](Medium/0007-reverse-integer/reverse-integer.py) |  |
 | 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | [Python](Easy/0009-palindrome-number/palindrome-number.py) |  |
 | 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | [Python](Medium/0011-container-with-most-water/container-with-most-water.py) |  |
 | 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | [Python](Easy/0014-longest-common-prefix/longest-common-prefix.py) |  |
@@ -45,6 +46,7 @@
 | 153 | [Find Minimum In Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/) | Medium | [Java](Medium/0153-find-minimum-in-rotated-sorted-array/find-minimum-in-rotated-sorted-array.java) |  |
 | 155 | [Min Stack](https://leetcode.com/problems/min-stack/) | Medium | [Python](Medium/0155-min-stack/min-stack.py) |  |
 | 169 | [Majority Element](https://leetcode.com/problems/majority-element/) | Easy | [Java](Easy/0169-majority-element/majority-element.java) |  |
+| 172 | [Factorial Trailing Zeroes](https://leetcode.com/problems/factorial-trailing-zeroes/) | Medium | [Java](Medium/0172-factorial-trailing-zeroes/factorial-trailing-zeroes.java) |  |
 | 190 | [Reverse Bits](https://leetcode.com/problems/reverse-bits/) | Easy | [Java](Easy/0190-reverse-bits/reverse-bits.java) |  |
 | 191 | [Number Of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) | Easy | [Java](Easy/0191-number-of-1-bits/number-of-1-bits.java) |  |
 | 199 | [Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/) | Medium | [Java](Medium/0199-binary-tree-right-side-view/binary-tree-right-side-view.java) |  |

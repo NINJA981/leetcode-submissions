@@ -1,6 +1,6 @@
 # LeetCode Solutions
 
-**149** problems solved — 87 easy · 62 medium · 0 hard
+**152** problems solved — 87 easy · 64 medium · 1 hard
 
 | # | Problem | Difficulty | Solution | Notes |
 | ---: | :--- | :--- | :--- | :---: |
@@ -10,6 +10,7 @@
 | 9 | [Palindrome Number](https://leetcode.com/problems/palindrome-number/) | Easy | [Python](Easy/0009-palindrome-number/palindrome-number.py) |  |
 | 11 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | [Python](Medium/0011-container-with-most-water/container-with-most-water.py) |  |
 | 14 | [Longest Common Prefix](https://leetcode.com/problems/longest-common-prefix/) | Easy | [Python](Easy/0014-longest-common-prefix/longest-common-prefix.py) |  |
+| 15 | [3sum](https://leetcode.com/problems/3sum/) | Medium | [Java](Medium/0015-3sum/3sum.java) |  |
 | 19 | [Remove Nth Node From End Of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/) | Medium | [Python](Medium/0019-remove-nth-node-from-end-of-list/remove-nth-node-from-end-of-list.py) |  |
 | 20 | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/) | Easy | [Java](Easy/0020-valid-parentheses/valid-parentheses.java) |  |
 | 21 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/) | Easy | [Python](Easy/0021-merge-two-sorted-lists/merge-two-sorted-lists.py) |  |
@@ -21,6 +22,7 @@
 | 35 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | [Java](Easy/0035-search-insert-position/search-insert-position.java) |  |
 | 39 | [Combination Sum](https://leetcode.com/problems/combination-sum/) | Medium | [Java](Medium/0039-combination-sum/combination-sum.java) |  |
 | 40 | [Combination Sum Ii](https://leetcode.com/problems/combination-sum-ii/) | Medium | [Java](Medium/0040-combination-sum-ii/combination-sum-ii.java) |  |
+| 42 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/) | Hard | [Java](Hard/0042-trapping-rain-water/trapping-rain-water.java) |  |
 | 46 | [Permutations](https://leetcode.com/problems/permutations/) | Medium | [Java](Medium/0046-permutations/permutations.java) |  |
 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | Medium | [Java](Medium/0049-group-anagrams/group-anagrams.java) |  |
 | 56 | [Merge Intervals](https://leetcode.com/problems/merge-intervals/) | Medium | [Java](Medium/0056-merge-intervals/merge-intervals.java) |  |
@@ -88,6 +90,7 @@
 | 455 | [Assign Cookies](https://leetcode.com/problems/assign-cookies/) | Easy | [Java](Easy/0455-assign-cookies/assign-cookies.java) |  |
 | 461 | [Hamming Distance](https://leetcode.com/problems/hamming-distance/) | Easy | [Java](Easy/0461-hamming-distance/hamming-distance.java) |  |
 | 485 | [Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | Easy | [Python](Easy/0485-max-consecutive-ones/max-consecutive-ones.py) |  |
+| 503 | [Next Greater Element Ii](https://leetcode.com/problems/next-greater-element-ii/) | Medium | [Java](Medium/0503-next-greater-element-ii/next-greater-element-ii.java) |  |
 | 509 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number/) | Easy | [Java](Easy/0509-fibonacci-number/fibonacci-number.java) |  |
 | 515 | [Find Largest Value In Each Tree Row](https://leetcode.com/problems/find-largest-value-in-each-tree-row/) | Medium | [Java](Medium/0515-find-largest-value-in-each-tree-row/find-largest-value-in-each-tree-row.java) |  |
 | 543 | [Diameter Of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/) | Easy | [Java](Easy/0543-diameter-of-binary-tree/diameter-of-binary-tree.java) |  |
